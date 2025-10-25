@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sally Nedal Khalil Nashwan — 162384</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root {
+      --bg: #0d1b2a;
+      --card: #1b263b;
+      --accent: #ff5e57; /* أحمر راقٍ */
+      --accent-light: #ff7b72;
+      --text: #e0e6ed;
+      --muted: #a8b2c1;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+      background: linear-gradient(135deg, #1b263b 0%, #0d1b2a 60%, #731717 100%);
+      padding: 32px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    nav {
+      width: 100%;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
+      padding: 12px;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    nav a {
+      color: var(--accent-light);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+    }
+    nav a:hover { color: var(--accent); }
+
+    .container { width: min(1000px, 100%); }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      padding: 22px 26px;
+      margin-bottom: 26px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 15px 35px rgba(0,0,0,0.5); }
+
+    header {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .avatar {
+      width: 140px; height: 140px; border-radius: 16px;
+      border: 2px solid var(--accent-light);
+      object-fit: cover;
+    }
+
+    h1, h2 {
+      color: var(--accent-light);
+      font-weight: 700;
+    }
+    h2 { border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 4px; }
+
+    table {
+      width: 100%; border-collapse: collapse; margin-top: 10px;
+    }
+    th, td {
+      padding: 12px 10px; text-align: left;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    a { color: var(--accent-light); text-decoration: none; }
+    a:hover { color: var(--accent); }
+
+    ul { padding-left: 1.2rem; }
+
+    .mailto {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 10px;
+      background: var(--accent);
+      color: white;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    .mailto:hover { background: var(--accent-light); }
+
+    footer {
+      text-align: center;
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+
+    @media (max-width: 640px) {
+      header { grid-template-columns: 1fr; text-align: center; }
+      .avatar { justify-self: center; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact Me</a>
+    </nav>
+
+    <header class="card">
+      <img class="avatar" src="myphoto.jpg" alt="Profile Photo" />
+      <div>
+        <h1>Sally Nedal Khalil Nashwan</h1>
+        <p>Major: <strong>Cybersecurity</strong> — Year: <strong>Fourth Year</strong></p>
+        <div>
+          <span style="background: var(--accent); padding:4px 8px; border-radius:8px; margin-right:4px;">Python</span>
+          <span style="background: var(--accent); padding:4px 8px; border-radius:8px; margin-right:4px;">C++</span>
+          <span style="background: var(--accent); padding:4px 8px; border-radius:8px;">JavaScript</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Soft Skills</h2>
+      <ul>
+        <li>Teamwork</li>
+        <li>Analytical Thinking</li>
+        <li>Problem Solving</li>
+        <li>Communication</li>
+        <li>Adaptability</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Favorite Tools and Languages</h2>
+      <table>
+        <thead><tr><th>Name</th><th>Official Website</th></tr></thead>
+        <tbody>
+          <tr><td>Python</td><td><a href="https://www.python.org" target="_blank">python.org</a></td></tr>
+          <tr><td>C++</td><td><a href="https://isocpp.org" target="_blank">isocpp.org</a></td></tr>
+          <tr><td>JavaScript</td><td><a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank">MDN JavaScript</a></td></tr>
+          <tr><td>Wireshark</td><td><a href="https://www.wireshark.org" target="_blank">wireshark.org</a></td></tr>
+          <tr><td>Kali Linux</td><td><a href="https://www.kali.org" target="_blank">kali.org</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>About Me</h2>
+      <p>I’m a Cybersecurity student passionate about technology and information protection.
+      I’m developing my skills in vulnerability analysis, penetration testing, and network management.
+      My goal is to be part of the generation that makes a real difference in digital security by
+      understanding cyber risks and tackling them with innovative and ethical solutions.
+      I believe that cybersecurity is not just a field of study but a responsibility to protect our digital future.</p>
+    </section>
+
+    <section class="card">
+      <h2>Cybersecurity Competitions 🔥</h2>
+      <table>
+        <thead>
+          <tr><th>Competition</th><th>Official Website</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Hack The Box CTFs</td><td><a href="https://ctf.hackthebox.com/" target="_blank">ctf.hackthebox.com</a></td></tr>
+          <tr><td>TryHackMe Challenges</td><td><a href="https://tryhackme.com/" target="_blank">tryhackme.com</a></td></tr>
+          <tr><td>CyberTalents</td><td><a href="https://cybertalents.com/" target="_blank">cybertalents.com</a></td></tr>
+          <tr><td>National Cyber Security CTF</td><td><a href="https://ncsctf.com/" target="_blank">ncsctf.com</a></td></tr>
+          <tr><td>DEFCON CTF</td><td><a href="https://defcon.org/html/links/dc-ctf.html" target="_blank">defcon.org</a></td></tr>
+          <tr><td>Google Capture The Flag (Google CTF)</td><td><a href="https://capturetheflag.withgoogle.com/" target="_blank">capturetheflag.withgoogle.com</a></td></tr>
+          <tr><td>PicoCTF</td><td><a href="https://picoctf.org/" target="_blank">picoctf.org</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <a class="mailto" href="mailto:snnashwan22@cit.just.edu.jo?subject=Hello%20Sally">✉️ Email Me</a>
+      <a class="mailto" href="tel:+962780738097">📞 Call: +962 78 073 8097</a>
+      <footer>University ID: <strong>162384</strong></footer>
+    </section>
+  </main>
+</body>
+</html>
